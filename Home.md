@@ -6,6 +6,7 @@
 Atributos:
 * nombre : string
 * descripción : string
+* color : string
 * ruta : LatLng[]
 
 ### Parada
