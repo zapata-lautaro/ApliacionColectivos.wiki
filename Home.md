@@ -1,1 +1,5 @@
-Welcome to the ApliacionColectivos wiki!
+#Aplicacion colectivos
+
+##Componentes
+
+### Home 
